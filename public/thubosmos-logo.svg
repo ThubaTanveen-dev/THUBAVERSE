@@ -1,0 +1,27 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 130">
+  <defs>
+    <linearGradient id="cosmic" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+
+  <g transform="translate(65 62)">
+    <circle r="34" fill="none" stroke="url(#cosmic)" stroke-width="3"/>
+    <ellipse rx="48" ry="17" fill="none" stroke="#a78bfa"
+      stroke-width="2" transform="rotate(-28)"/>
+    <circle cx="0" cy="0" r="15" fill="url(#cosmic)"/>
+    <circle cx="5" cy="-5" r="4" fill="#fff"/>
+    <circle cx="44" cy="-23" r="4" fill="#38bdf8"/>
+    <path d="M-48 -39 L-44 -30 L-35 -26 L-44 -22 L-48 -13 L-52 -22 L-61 -26 L-52 -30Z"
+      fill="#fff"/>
+  </g>
+
+  <text x="130" y="65" font-family="Arial,sans-serif"
+    font-size="39" font-weight="bold" fill="#ffffff">THubOSMOS</text>
+  <text x="133" y="91" font-family="Arial,sans-serif"
+    font-size="12" letter-spacing="2.2" fill="#a5b4fc">
+    EXPLORE BEYOND. DISCOVER EVERYTHING.
+  </text>
+</svg>
