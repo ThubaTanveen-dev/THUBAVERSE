@@ -1,4 +1,4 @@
-
+import { Analytics } from '@vercel/analytics/react'
 import { BrowserRouter, Routes, Route, Link } from 'react-router-dom'
 import './App.css'
 
@@ -10,6 +10,7 @@ import About from './About'
 
 function App() {
   return (
+    
     <BrowserRouter>
       <div className="app">
 
@@ -77,6 +78,7 @@ function App() {
         <footer>
           <p>✦ THUBAVERSE — A universe created by Thuba.</p>
         </footer>
+        <Analytics />
 
       </div>
     </BrowserRouter>
